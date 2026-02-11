@@ -1,0 +1,108 @@
+body {
+    background-color: #0a0a0a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+.login-container {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 4px solid transparent;
+    animation: 
+        wave 4s linear infinite, 
+        rotate 10s linear infinite; 
+}
+
+.ring-1 {
+    width: 530px;
+    height: 530px;
+    border: 4px solid #00d2ff;
+    animation-duration: 3s, 5s;
+    box-shadow: 0 0 20px #00d2ff;
+}
+
+.ring-2 {
+    width: 540px;
+    height: 540px;
+    border: 4px solid #5056bf;
+    animation-duration: 4s, 7s; 
+    animation-direction: normal, reverse;
+    box-shadow: 0 0 20px #5056bf;
+
+}
+
+.ring-3 {
+    width: 550px;
+    height: 550px;
+    border: 4px solid #4e71fc;
+    animation-duration: 5s, 10s;
+    box-shadow: 0 0 20px #4e71fc;
+
+}
+
+@keyframes wave {
+    0%, 100% {
+        border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    }
+    33% {
+        border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%;
+    }
+    66% {
+        border-radius: 30% 60% 70% 40% / 50% 60% 30% 40%;
+    }
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.login-form {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    color: white;
+    z-index: 10;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-form input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    background: #222;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+}
+
+.login-form button {
+    width: 110%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #00d2ff;
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
